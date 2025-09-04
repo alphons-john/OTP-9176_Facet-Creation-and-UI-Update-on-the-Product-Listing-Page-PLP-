@@ -1,0 +1,13 @@
+{
+    "type": "object",
+    "properties": { 
+        "Facetcreation.config": {
+            "group": "extensions",
+            "subtab": "Facetcreation_subtab",
+            "type": "string",
+            "title": "Facetcreation_Title",
+            "description": "Config description example",
+            "default": "Default config example"
+        }
+    }
+}

@@ -1,0 +1,78 @@
+{
+    "name": "FacetCreationModule",
+    "fantasyName": "Facet creation",
+    "vendor": "JJ",
+    "version": "1.0.0",
+    "type": "extension",
+    "target": "SCA,SCS",
+    "target_version": {
+        "SCA": ">=25.1.0",
+        "SCS": ">=25.1.0"
+    },
+    "description": "Facet Creation and UI Update on the Product Listing Page (PLP)",
+    "skins": [],
+    "assets": {
+        "img": {
+            "files": []
+        },
+        "fonts": {
+            "files": []
+        },
+        "services": {
+            "files": [
+                "services/Facetcreation.Service.ss"
+            ]
+        }
+    },
+    "configuration": {
+        "files": [
+            "Modules/Facetcreation/Configuration/Facetcreation.json"
+        ]
+    },
+    "sass": {
+        "entry_points": {
+            "shopping": "Modules/Facetcreation/Sass/_facetcreationmodule-facetcreation.scss"
+        },
+        "files": [
+            "Modules/Facetcreation/Sass/_facetcreationmodule-facetcreation.scss"
+        ]
+    },
+    "templates": {
+        "application": {
+            "shopping": {
+                "files": [
+                    "Modules/Facetcreation/Templates/jj_facetcreationmodule_facetcreation.tpl",
+                    "Modules/Facetcreation/Templates/jj_facets_facets_display.tpl"
+                ]
+            }
+        }
+    },
+    "javascript": {
+        "entry_points": {
+            "shopping": "Modules/Facetcreation/JavaScript/JJ.FacetCreationModule.Facetcreation.js"
+        },
+        "application": {
+            "shopping": {
+                "files": [
+                    "Modules/Facetcreation/JavaScript/JJ.FacetCreationModule.Facetcreation.js",
+                    "Modules/Facetcreation/JavaScript/Facetcreation.View.js",
+                    "Modules/Facetcreation/JavaScript/JJ.FacetCreationModule.Facetcreation.Model.js",
+                    "Modules/Facetcreation/JavaScript/JJ.FacetCreationModule.Facetcreation.SS2Model.js"
+                ]
+            }
+        }
+    },
+    "ssp-libraries": {
+        "entry_point": "Modules/Facetcreation/SuiteScript/JJ.FacetCreationModule.Facetcreation.js",
+        "files": [
+            "Modules/Facetcreation/SuiteScript/JJ.FacetCreationModule.Facetcreation.js",
+            "Modules/Facetcreation/SuiteScript/Facetcreation.ServiceController.js"
+        ]
+    },
+    "local_folder": "Workspace\\FacetCreationModule",
+    "suitescript2": {
+        "files": [
+            "Modules/Facetcreation/SuiteScript2/Facetcreation.Service.ss"
+        ]
+    }
+}
